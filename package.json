@@ -1,0 +1,54 @@
+{
+  "name": "@workingmodel/why-wont-this-install",
+  "version": "1.0.0",
+  "description": "Diagnoses why npm install is failing and tells you in plain English how to fix it.",
+  "license": "MIT",
+  "author": "Working Model",
+  "bin": {
+    "why-wont-this-install": "dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.1.0",
+    "typescript": "^5.4.5",
+    "vitest": "^4.1.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "npm",
+    "install",
+    "error",
+    "debug",
+    "dependencies",
+    "peer",
+    "lockfile",
+    "cli",
+    "troubleshoot",
+    "node",
+    "package"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/workingmodel/why-wont-this-install.git"
+  },
+  "homepage": "https://github.com/workingmodel/why-wont-this-install#readme"
+}
