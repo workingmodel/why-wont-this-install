@@ -73,4 +73,4 @@ You've seen it: `npm install` fails with a wall of red text and the actual reaso
 
 ---
 
-More tools from Working Model → [workingmodel.co](https://workingmodel.co)
+More tools from Working Model → [workingmodel.co](https://workingmodel.co) · [npm @workingmodel](https://www.npmjs.com/org/workingmodel)
